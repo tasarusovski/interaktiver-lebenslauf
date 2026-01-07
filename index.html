@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lebenslauf - Tatjana Rusovski</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <!-- Blurred Background -->
+    <div class="background"></div>
+    <div class="background-overlay"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-brand">Tatjana Rusovski</div>
+                <div class="nav-menu">
+                    <button class="nav-link" onclick="scrollToSection('hero')">Start</button>
+                    <button class="nav-link" onclick="scrollToSection('education')">Ausbildung</button>
+                    <button class="nav-link" onclick="scrollToSection('skills')">Fähigkeiten</button>
+                    <button class="nav-link" onclick="scrollToSection('contact')">Kontakt</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="glass-card hero-card">
+                    <div class="hero-content">
+                        <div class="profile-image-container">
+                            <img src="slikayalebenslauf.jpg" 
+                                 alt="Profilbild" 
+                                 class="profile-image">
+                        </div>
+                        <div class="hero-text">
+                            <h1>Tatjana Rusovski</h1>
+                            <h2 class="subtitle">Studentin der Medien- und Softwareinformatik</h2>
+                            <div class="personal-info">
+                                <p><strong>Geburtsdatum:</strong> 25.12.2002</p>
+                                <p><strong>Geburtsort:</strong> Sremska Mitrovica, Serbien</p>
+                                <p><strong>Wohnort:</strong> Esslingen am Neckar</p>
+                            </div>
+                            <p class="description">
+                                Motivierte Informatik-Studentin mit Leidenschaft für digitale Medien und Softwareentwicklung. 
+                                Aktuell im Studium an der Hochschule Esslingen mit Schwerpunkt Medien- und Softwareinformatik 
+                                und Interesse an kreativen und technischen Lösungen.
+                            </p>
+                            <div class="hero-buttons">
+                                <button class="btn btn-primary" onclick="scrollToSection('contact')">Kontakt aufnehmen</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Ausbildung</h2>
+                
+                <!-- Interaktive Education Cards -->
+                <div class="education-item glass-card">
+                    <div class="education-header" onclick="toggleDetails('edu1')">
+                        <div class="education-title">
+                            <h3>Bachelor - Medien- und Softwareinformatik</h3>
+                            <p class="institution">Hochschule Esslingen</p>
+                        </div>
+                        <div class="period">09.2024 - Heute</div>
+                        <span class="toggle-icon" id="icon-edu1">▼</span>
+                    </div>
+                    <div class="education-details" id="edu1">
+                        <p>Studium mit Schwerpunkt auf Softwareentwicklung, Medientechnologie und digitale Anwendungen. Erwerb fundierter Kenntnisse in Programmierung, Webentwicklung und Mediengestaltung.</p>
+                    </div>
+                </div>
+
+                <div class="education-item glass-card">
+                    <div class="education-header" onclick="toggleDetails('edu2')">
+                        <div class="education-title">
+                            <h3>Abitur</h3>
+                            <p class="institution">Sozialwissenschaftliches Gymnasium Tübingen</p>
+                        </div>
+                        <div class="period">09.2020 - 06.2023</div>
+                        <span class="toggle-icon" id="icon-edu2">▼</span>
+                    </div>
+                    <div class="education-details" id="edu2">
+                        <p>Allgemeine Hochschulreife mit sozialwissenschaftlichem Schwerpunkt. Fundierte Ausbildung in gesellschaftlichen und wissenschaftlichen Fächern.</p>
+                    </div>
+                </div>
+
+                <div class="education-item glass-card">
+                    <div class="education-header" onclick="toggleDetails('edu3')">
+                        <div class="education-title">
+                            <h3>Mittlere Reife</h3>
+                            <p class="institution">Werkrealschule Rottenburg am Neckar</p>
+                        </div>
+                        <div class="period">09.2019 - 07.2020</div>
+                        <span class="toggle-icon" id="icon-edu3">▼</span>
+                    </div>
+                    <div class="education-details" id="edu3">
+                        <p>Erwerb der mittleren Reife als Grundlage für die weitere schulische Laufbahn.</p>
+                    </div>
+                </div>
+
+                <div class="education-item glass-card">
+                    <div class="education-header" onclick="toggleDetails('edu4')">
+                        <div class="education-title">
+                            <h3>Hauptschulabschluss</h3>
+                            <p class="institution">Werkrealschule Rottenburg am Neckar</p>
+                        </div>
+                        <div class="period">09.2017 - 07.2019</div>
+                        <span class="toggle-icon" id="icon-edu4">▼</span>
+                    </div>
+                    <div class="education-details" id="edu4">
+                        <p>Erfolgreicher Abschluss der Hauptschule nach dem Umzug nach Deutschland.</p>
+                    </div>
+                </div>
+
+                <div class="education-item glass-card">
+                    <div class="education-header" onclick="toggleDetails('edu5')">
+                        <div class="education-title">
+                            <h3>Grundschule</h3>
+                            <p class="institution">Sremska Mitrovica, Serbien</p>
+                        </div>
+                        <div class="period">2009 - 2017</div>
+                        <span class="toggle-icon" id="icon-edu5">▼</span>
+                    </div>
+                    <div class="education-details" id="edu5">
+                        <p>Grundschulausbildung in Serbien, wo ich meine ersten schulischen Erfahrungen sammelte.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Fähigkeiten & Kenntnisse</h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-card">
+                        <h3>Sprachkenntnisse</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Serbisch (Muttersprache)</span>
+                            <span class="skill-tag">Deutsch (fließend)</span>
+                            <span class="skill-tag">Englisch (fließend)</span>
+                            <span class="skill-tag">Spanisch (Grundkenntnisse)</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card">
+                        <h3>EDV-Kenntnisse</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Microsoft Word</span>
+                            <span class="skill-tag">Microsoft Excel</span>
+                            <span class="skill-tag">Microsoft PowerPoint</span>
+                            <span class="skill-tag">Office-Anwendungen</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card">
+                        <h3>Soziale Kompetenzen</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Teamarbeit</span>
+                            <span class="skill-tag">Kundenberatung</span>
+                            <span class="skill-tag">Kommunikation</span>
+                            <span class="skill-tag">Organisationsfähigkeit</span>
+                            <span class="skill-tag">Führungskompetenz</span>
+                            <span class="skill-tag">Event-Management</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card">
+                        <h3>Interessen & Hobbys</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Nageldesign</span>
+                            <span class="skill-tag">Content Creation</span>
+                            <span class="skill-tag">Reisen & Kulturen</span>
+                            <span class="skill-tag">Fitnessstudio</span>
+                            <span class="skill-tag">Führerschein Klasse B</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Kontakt</h2>
+                <div class="contact-grid">
+                    <div class="glass-card contact-card">
+                        <h3>Kontaktinformationen</h3>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <p class="contact-label">Email</p>
+                                <p class="contact-value">tasarusovski@gmail.com</p>
+                            </div>
+                            <div class="contact-item">
+                                <p class="contact-label">Telefon</p>
+                                <p class="contact-value">0172 8595711</p>
+                            </div>
+                            <div class="contact-item">
+                                <p class="contact-label">Adresse</p>
+                                <p class="contact-value">Mettingerstrasse 117, 73072 Esslingen am Neckar</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-card">
+                        <h3>Nachricht senden</h3>
+                        <form class="contact-form" onsubmit="handleSubmit(event)">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="Ihr Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="ihre.email@beispiel.de" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Nachricht</label>
+                                <textarea id="message" rows="5" placeholder="Ihre Nachricht..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Tatjana Rusovski. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
